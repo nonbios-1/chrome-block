@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Daily Site Limit",
+  "version": "2.0",
+  "description": "Block chosen sites after a daily time limit. Everything stays on this computer.",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": ["*://*/*"],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
